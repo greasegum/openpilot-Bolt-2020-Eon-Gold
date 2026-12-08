@@ -351,7 +351,7 @@ class SccSmoother(SingletonInstance):
 
   def update_max_speed(self, max_speed, limited_curv):
 
-    if not self.longcontrol or self.max_speed_clu <= 0:
+    if self.max_speed_clu <= 0:
       self.max_speed_clu = max_speed
     else:
       kp = 0.01 #if limited_curv else 0.01
